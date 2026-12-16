@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://app.notion.com/p/4388a022935d80b59fcbfece25d8bfe4"><img src="https://img.shields.io/badge/Portfolio-25292D?style=flat-square&logo=notion&logoColor=white" alt="Portfolio"></a>
+  <a href="https://emerald-oriole-972.notion.site/Backend-Developer-Portfolio-4388a022935d80e1a683dfddddbfca12"><img src="https://img.shields.io/badge/Portfolio-25292D?style=flat-square&logo=notion&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/hxxzin"><img src="https://img.shields.io/badge/LinkedIn-25292D?style=flat-square" alt="LinkedIn"></a>
   <a href="mailto:hxxjin.shin@gmail.com"><img src="https://img.shields.io/badge/Email-25292D?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
