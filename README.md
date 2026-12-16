@@ -86,79 +86,19 @@
 
 ## Engineering Highlights
 
-<table width="100%">
-  <tr>
-    <td width="115" valign="top">
-      <strong>이멍전시</strong>
-    </td>
-    <td width="595" valign="top">
-      <strong>AI 분석 기능 전담 개발</strong> 및 외부 API 연동
-      <br>
-      DB 트랜잭션 경계 분리 및 결과 재사용
-      <h3>
-        <sub>최초 분석</sub> 12.0s
-        &nbsp; → &nbsp;
-        <sub>동일 세션 재요청</sub> 0.16s
-        &nbsp;
-        <sub>(로컬 테스트 1회 비교)</sub>
-      </h3>
-    </td>
-    <td width="90" align="right" valign="top">
-      <a href="https://github.com/BabyMungsoo/BabyMungsoo_BE/pull/20">
-        <strong>PR #20</strong>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>자리있솜</strong>
-    </td>
-    <td>
-      리뷰 일괄 처리를 yield 기반 순차 처리로 개선
-    </td>
-    <td align="right">
-      <a href="https://github.com/Team-BabyLion/Jariitsom/pull/32">
-        <strong>PR #32</strong>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>ARETEUM</strong>
-    </td>
-    <td>
-      메뉴와 옵션 데이터를 1:N 관계로 분리하여 확장성 고려
-    </td>
-    <td align="right">
-      <a href="https://github.com/likelion-DWU-13th/2025ARETEUM-BackEnd/pull/25">
-        <strong>PR #25</strong>
-      </a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/BabyMungsoo/BabyMungsoo_BE/pull/20"><img src="./engineering-imung.png" width="100%" alt="이멍전시 — AI 분석 기능 전담 개발, 외부 API 연동, DB 트랜잭션 경계 분리 및 결과 재사용. 최초 분석 12.0s, 동일 세션 재요청 0.16s (로컬 테스트 1회 비교). PR #20"></a>
+  <br>
+  <a href="https://github.com/Team-BabyLion/Jariitsom/pull/32"><img src="./engineering-jari.png" width="100%" alt="자리있솜 — 리뷰 일괄 처리를 yield 기반 순차 처리로 개선. PR #32"></a>
+  <br>
+  <a href="https://github.com/likelion-DWU-13th/2025ARETEUM-BackEnd/pull/25"><img src="./engineering-areteum.png" width="100%" alt="ARETEUM — 메뉴와 옵션 데이터를 1:N 관계로 분리하여 확장성 고려. PR #25"></a>
+</p>
 
 ## Data-driven Experience
 
 **밀리의 서재 기능 개선 프로젝트**
 
-<table>
-  <tr>
-    <th align="center">수집 리뷰</th>
-    <th align="center">저평점 리뷰 선별</th>
-    <th align="center">팀 설문 응답</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3><strong>19,989건</strong></h3>
-    </td>
-    <td align="center">
-      <h3><strong>7,259건</strong></h3>
-    </td>
-    <td align="center">
-      <h3><strong>40명</strong></h3>
-    </td>
-  </tr>
-</table>
+<img src="./millie-metrics.png" width="100%" alt="수집 리뷰 19,989건 / 저평점 리뷰 선별 7,259건 / 팀 설문 응답 40명">
 
 - 리뷰 크롤링 및 텍스트 데이터 전처리
 - LDA 및 BERTopic 기반 토픽 분석
